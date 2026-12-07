@@ -1,0 +1,202 @@
+// Project Totengraeber (BJ3) digitized (7042 Hz) and OPL2 AdLib sounds.
+// Digi assignments match Wolf3D 1.4's WolfDigiMap with BJ3's repurposed slots
+// verified by waveform correlation against totengraeber.pk3 (DS*):
+//   02/03=door, 04=mgun, 05=pistol, 06=gatling, 11=ssfire, 12/13/34/35/40/41/42=guard die,
+//   14=gatling jam, 17=mutant die, 18=mecha sight, 19=hitler die, 22=slurpie, 23=fake sight,
+//   24=schabbs die, 25=schabbs sight, 26/30/36/37/45=bunker ambient 1..5, 28=officer die,
+//   29=dog attack, 31=mecha die, 33=hitler sight, 38=elevator switch, 43=getgatling, 44=getmachine.
+
+bj3/digi00  "Sounds/BJ3/digi00.wav"
+bj3/digi01  "Sounds/BJ3/digi01.wav"
+bj3/digi02  "Sounds/BJ3/digi02.wav"
+bj3/digi03  "Sounds/BJ3/digi03.wav"
+bj3/digi04  "Sounds/BJ3/digi04.wav"
+bj3/digi05  "Sounds/BJ3/digi05.wav"
+bj3/digi06  "Sounds/BJ3/digi06.wav"
+bj3/digi07  "Sounds/BJ3/digi07.wav"
+bj3/digi08  "Sounds/BJ3/digi08.wav"
+bj3/digi09  "Sounds/BJ3/digi09.wav"
+bj3/digi10  "Sounds/BJ3/digi10.wav"
+bj3/digi11  "Sounds/BJ3/digi11.wav"
+bj3/digi12  "Sounds/BJ3/digi12.wav"
+bj3/digi13  "Sounds/BJ3/digi13.wav"
+bj3/digi14  "Sounds/BJ3/digi14.wav"
+bj3/digi15  "Sounds/BJ3/digi15.wav"
+bj3/digi16  "Sounds/BJ3/digi16.wav"
+bj3/digi17  "Sounds/BJ3/digi17.wav"
+bj3/digi18  "Sounds/BJ3/digi18.wav"
+bj3/digi19  "Sounds/BJ3/digi19.wav"
+bj3/digi20  "Sounds/BJ3/digi20.wav"
+bj3/digi21  "Sounds/BJ3/digi21.wav"
+bj3/digi22  "Sounds/BJ3/digi22.wav"
+bj3/digi23  "Sounds/BJ3/digi23.wav"
+bj3/digi24  "Sounds/BJ3/digi24.wav"
+bj3/digi25  "Sounds/BJ3/digi25.wav"
+bj3/digi26  "Sounds/BJ3/digi26.wav"
+bj3/digi27  "Sounds/BJ3/digi27.wav"
+bj3/digi28  "Sounds/BJ3/digi28.wav"
+bj3/digi29  "Sounds/BJ3/digi29.wav"
+bj3/digi30  "Sounds/BJ3/digi30.wav"
+bj3/digi31  "Sounds/BJ3/digi31.wav"
+bj3/digi32  "Sounds/BJ3/digi32.wav"
+bj3/digi33  "Sounds/BJ3/digi33.wav"
+bj3/digi34  "Sounds/BJ3/digi34.wav"
+bj3/digi35  "Sounds/BJ3/digi35.wav"
+bj3/digi36  "Sounds/BJ3/digi36.wav"
+bj3/digi37  "Sounds/BJ3/digi37.wav"
+bj3/digi38  "Sounds/BJ3/digi38.wav"
+bj3/digi39  "Sounds/BJ3/digi39.wav"
+bj3/digi40  "Sounds/BJ3/digi40.wav"
+bj3/digi41  "Sounds/BJ3/digi41.wav"
+bj3/digi42  "Sounds/BJ3/digi42.wav"
+bj3/digi43  "Sounds/BJ3/digi43.wav"
+bj3/digi44  "Sounds/BJ3/digi44.wav"
+bj3/digi45  "Sounds/BJ3/digi45.wav"
+
+$alias bj3/halt          bj3/digi00
+$alias bj3/dogbark       bj3/digi01
+$alias bj3/closedoor     bj3/digi02
+$alias bj3/opendoor      bj3/digi03
+$alias bj3/machinegun    bj3/digi04
+$alias bj3/pistol        bj3/digi05
+$alias bj3/gatling       bj3/digi06
+$alias bj3/schutzad      bj3/digi07
+$alias bj3/gutentag      bj3/digi08
+$alias bj3/mutti         bj3/digi09
+$alias bj3/bossfire      bj3/digi10
+$alias bj3/ssfire        bj3/digi11
+$random bj3/death1       { bj3/digi12 bj3/digi13 bj3/digi34 bj3/digi35 bj3/digi40 bj3/digi41 bj3/digi42 }
+$alias bj3/death2        bj3/digi13
+$alias bj3/gatlingjam    bj3/digi14
+$alias bj3/pushwall      bj3/digi15
+$alias bj3/dogdeath      bj3/digi16
+$alias bj3/mutantdeath   bj3/digi17
+$alias bj3/mechasight    bj3/digi18
+$alias bj3/hitlerdeath   bj3/digi19
+$alias bj3/leben         bj3/digi20
+$alias bj3/nazifire      bj3/digi21
+$alias bj3/slurpie       bj3/digi22
+$alias bj3/fakesight     bj3/digi23
+$alias bj3/schabbsdeath  bj3/digi24
+$alias bj3/schabbssight  bj3/digi25
+$alias bj3/spion         bj3/digi27
+$alias bj3/officerdeath  bj3/digi28
+$alias bj3/dogattack     bj3/digi29
+$alias bj3/mechadeath    bj3/digi31
+$alias bj3/hitlersight   bj3/digi33
+$alias bj3/switch        bj3/digi38
+$alias bj3/getgatling    bj3/digi43
+$alias bj3/getmachine    bj3/digi44
+$alias bj3/gretelsight   bj3/digi08
+$alias bj3/giftsight     bj3/digi25
+$alias bj3/fatsight      bj3/digi08
+
+// Bunker ambient sounds (totengraeber.pk3: DSAMBNT1..5 = VSWAP.BJ3 digi 26, 30, 36, 37, 45)
+$random bj3/ambient { bj3/ambient1 bj3/ambient2 bj3/ambient3 bj3/ambient4 bj3/ambient5 }
+$alias bj3/ambient1      bj3/digi26
+$alias bj3/ambient2      bj3/digi30
+$alias bj3/ambient3      bj3/digi36
+$alias bj3/ambient4      bj3/digi37
+$alias bj3/ambient5      bj3/digi45
+
+bj3/adlib000  "Sounds/BJ3/adlib000.wav"
+bj3/adlib001  "Sounds/BJ3/adlib001.wav"
+bj3/adlib002  "Sounds/BJ3/adlib002.wav"
+bj3/adlib003  "Sounds/BJ3/adlib003.wav"
+bj3/adlib004  "Sounds/BJ3/adlib004.wav"
+bj3/adlib005  "Sounds/BJ3/adlib005.wav"
+bj3/adlib006  "Sounds/BJ3/adlib006.wav"
+bj3/adlib007  "Sounds/BJ3/adlib007.wav"
+bj3/adlib008  "Sounds/BJ3/adlib008.wav"
+bj3/adlib009  "Sounds/BJ3/adlib009.wav"
+bj3/adlib010  "Sounds/BJ3/adlib010.wav"
+bj3/adlib011  "Sounds/BJ3/adlib011.wav"
+bj3/adlib012  "Sounds/BJ3/adlib012.wav"
+bj3/adlib013  "Sounds/BJ3/adlib013.wav"
+bj3/adlib014  "Sounds/BJ3/adlib014.wav"
+bj3/adlib015  "Sounds/BJ3/adlib015.wav"
+bj3/adlib016  "Sounds/BJ3/adlib016.wav"
+bj3/adlib017  "Sounds/BJ3/adlib017.wav"
+bj3/adlib018  "Sounds/BJ3/adlib018.wav"
+bj3/adlib019  "Sounds/BJ3/adlib019.wav"
+bj3/adlib020  "Sounds/BJ3/adlib020.wav"
+bj3/adlib021  "Sounds/BJ3/adlib021.wav"
+bj3/adlib022  "Sounds/BJ3/adlib022.wav"
+bj3/adlib023  "Sounds/BJ3/adlib023.wav"
+bj3/adlib024  "Sounds/BJ3/adlib024.wav"
+bj3/adlib025  "Sounds/BJ3/adlib025.wav"
+bj3/adlib026  "Sounds/BJ3/adlib026.wav"
+bj3/adlib027  "Sounds/BJ3/adlib027.wav"
+bj3/adlib028  "Sounds/BJ3/adlib028.wav"
+bj3/adlib029  "Sounds/BJ3/adlib029.wav"
+bj3/adlib030  "Sounds/BJ3/adlib030.wav"
+bj3/adlib031  "Sounds/BJ3/adlib031.wav"
+bj3/adlib032  "Sounds/BJ3/adlib032.wav"
+bj3/adlib033  "Sounds/BJ3/adlib033.wav"
+bj3/adlib034  "Sounds/BJ3/adlib034.wav"
+bj3/adlib035  "Sounds/BJ3/adlib035.wav"
+bj3/adlib036  "Sounds/BJ3/adlib036.wav"
+bj3/adlib037  "Sounds/BJ3/adlib037.wav"
+bj3/adlib038  "Sounds/BJ3/adlib038.wav"
+bj3/adlib039  "Sounds/BJ3/adlib039.wav"
+bj3/adlib040  "Sounds/BJ3/adlib040.wav"
+bj3/adlib041  "Sounds/BJ3/adlib041.wav"
+bj3/adlib042  "Sounds/BJ3/adlib042.wav"
+bj3/adlib043  "Sounds/BJ3/adlib043.wav"
+bj3/adlib044  "Sounds/BJ3/adlib044.wav"
+bj3/adlib045  "Sounds/BJ3/adlib045.wav"
+bj3/adlib046  "Sounds/BJ3/adlib046.wav"
+bj3/adlib047  "Sounds/BJ3/adlib047.wav"
+bj3/adlib048  "Sounds/BJ3/adlib048.wav"
+bj3/adlib049  "Sounds/BJ3/adlib049.wav"
+bj3/adlib050  "Sounds/BJ3/adlib050.wav"
+bj3/adlib051  "Sounds/BJ3/adlib051.wav"
+bj3/adlib052  "Sounds/BJ3/adlib052.wav"
+bj3/adlib053  "Sounds/BJ3/adlib053.wav"
+bj3/adlib054  "Sounds/BJ3/adlib054.wav"
+bj3/adlib055  "Sounds/BJ3/adlib055.wav"
+bj3/adlib056  "Sounds/BJ3/adlib056.wav"
+bj3/adlib057  "Sounds/BJ3/adlib057.wav"
+bj3/adlib058  "Sounds/BJ3/adlib058.wav"
+bj3/adlib059  "Sounds/BJ3/adlib059.wav"
+bj3/adlib060  "Sounds/BJ3/adlib060.wav"
+bj3/adlib061  "Sounds/BJ3/adlib061.wav"
+bj3/adlib062  "Sounds/BJ3/adlib062.wav"
+bj3/adlib063  "Sounds/BJ3/adlib063.wav"
+bj3/adlib064  "Sounds/BJ3/adlib064.wav"
+bj3/adlib065  "Sounds/BJ3/adlib065.wav"
+bj3/adlib066  "Sounds/BJ3/adlib066.wav"
+bj3/adlib067  "Sounds/BJ3/adlib067.wav"
+bj3/adlib068  "Sounds/BJ3/adlib068.wav"
+bj3/adlib069  "Sounds/BJ3/adlib069.wav"
+bj3/adlib070  "Sounds/BJ3/adlib070.wav"
+bj3/adlib071  "Sounds/BJ3/adlib071.wav"
+bj3/adlib072  "Sounds/BJ3/adlib072.wav"
+bj3/adlib073  "Sounds/BJ3/adlib073.wav"
+bj3/adlib074  "Sounds/BJ3/adlib074.wav"
+bj3/adlib075  "Sounds/BJ3/adlib075.wav"
+bj3/adlib076  "Sounds/BJ3/adlib076.wav"
+bj3/adlib077  "Sounds/BJ3/adlib077.wav"
+bj3/adlib078  "Sounds/BJ3/adlib078.wav"
+bj3/adlib079  "Sounds/BJ3/adlib079.wav"
+bj3/adlib080  "Sounds/BJ3/adlib080.wav"
+bj3/adlib081  "Sounds/BJ3/adlib081.wav"
+bj3/adlib082  "Sounds/BJ3/adlib082.wav"
+bj3/adlib083  "Sounds/BJ3/adlib083.wav"
+bj3/adlib084  "Sounds/BJ3/adlib084.wav"
+bj3/adlib085  "Sounds/BJ3/adlib085.wav"
+bj3/adlib086  "Sounds/BJ3/adlib086.wav"
+
+$alias bj3/schabbsthrow  bj3/adlib008
+$alias bj3/getkey        bj3/adlib012
+$alias bj3/knife         bj3/adlib023
+$alias bj3/getammo       bj3/adlib031
+$alias bj3/health1       bj3/adlib033
+$alias bj3/health2       bj3/adlib034
+$alias bj3/bonus1        bj3/adlib035
+$alias bj3/bonus2        bj3/adlib036
+$alias bj3/bonus3        bj3/adlib037
+$alias bj3/bonus4        bj3/adlib074
+$alias bj3/bonus1up      bj3/adlib044
+$alias bj3/flamethrower  bj3/adlib069
+$alias bj3/missilefire   bj3/adlib085

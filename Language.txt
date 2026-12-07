@@ -1,0 +1,5 @@
+[enu default]
+SK_1 = "It's nap time.";
+SK_2 = "Is that gun real?";
+SK_3 = "Ready for action.";
+SK_4 = "Engage and destroy!";

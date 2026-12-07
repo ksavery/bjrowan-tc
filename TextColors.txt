@@ -1,0 +1,2 @@
+// Greyed-out menu entries: TOTEN.EXE DEACTIVE, the windows' top/left edge (DOSBox capture)
+TotengraeberMenuDisable { #005959 #005959 }

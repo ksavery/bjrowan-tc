@@ -1,0 +1,38 @@
+// Locks check for the exact key class (not subclasses), so the TC's gold and silver
+// locks must also name BJ3's own keys (Bj3YellowKey / Bj3BlueKey: BJ3's pickup sound),
+// or BJ3's gold key wouldn't open a gold door.
+Lock 60
+{
+	//$Title "Gold Key"
+	Any { YellowKey YellowKeyLost Bj3YellowKey }
+	Message "You need the Gold Key to open this door!"
+	RemoteMessage "You need the Gold Key to open this door!"
+	MapColor 228 216 0
+}
+
+Lock 61
+{
+	//$Title "Silver Key"
+	Any { BlueKey BlueKeyLost Bj3BlueKey }
+	Message "You need the Silver Key to open this door!"
+	RemoteMessage "You need the Silver Key to open this door!"
+	MapColor 32 176 176
+}
+
+Lock 62
+{
+	//$Title "Bronze Key"
+	Any { RedKey TotengraeberBronzeKey }
+	RemoteMessage "You need the Bronze Key to open this door!"
+	Message "You need the Bronze Key to open this door!"
+	Mapcolor 205 127 50
+}
+
+Lock 63
+{
+	//$Title "Elevator Key"
+	Any { GreenKey TotengraeberElevatorKey }
+	RemoteMessage "You need the Elevator Key to open this door!"
+	Message "You need the Elevator Key to open this door!"
+	Mapcolor 160 160 160
+}

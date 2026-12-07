@@ -1,0 +1,69 @@
+gameinfo
+{
+	AddEventHandlers = "WolfModDefaults", "WolfModProjectiles", "Bj3BlockMarkers", "TotengraeberLights", "TotengraeberRules", "WolfModSmokeTest"
+	StatScreen_Single = "WolfModStats"
+	StatScreen_Coop = "WolfModStats"
+	StatScreen_DM = "WolfModStats"
+}
+
+defaultmap
+{
+	NoCrouch
+	NoJump
+	No_Grinding_Polyobj
+	Cluster = -1
+	sky1 = "CEILING"
+}
+
+// Project Totengraeber — 41 main floors + 7 secret floors (GAMEMAPS.BJ3 slots 0..47)
+// Music references AUDIOT.BJ3's own 27 IMF tracks (Music/BJ3MUS00..26.wlf).
+
+map BJ3L01 "Sewer Access 1" { levelnum = 9001 next = BJ3L02 secretnext = BJ3S01 par = 90 music = "Music/BJ3MUS20.wlf" }
+map BJ3L02 "Sewer Access 2" { levelnum = 9002 next = BJ3L03 secretnext = BJ3S01 par = 120 music = "Music/BJ3MUS13.wlf" }
+map BJ3L03 "Sturmwind 1" { levelnum = 9003 next = BJ3L04 secretnext = BJ3S01 par = 60 music = "Music/BJ3MUS03.wlf" }
+map BJ3L04 "Sturmwind 2" { levelnum = 9004 next = BJ3L05 secretnext = BJ3S01 par = 150 music = "Music/BJ3MUS07.wlf" }
+map BJ3L05 "Sturmwind 3" { levelnum = 9005 next = BJ3L06 secretnext = BJ3S01 par = 120 music = "Music/BJ3MUS17.wlf" }
+map BJ3L06 "Tunnel 1" { levelnum = 9006 next = BJ3L07 secretnext = BJ3S01 par = 105 music = "Music/BJ3MUS26.wlf" }
+map BJ3L07 "Shattenspender 1" { levelnum = 9007 next = BJ3L08 secretnext = BJ3S01 par = 120 music = "Music/BJ3MUS05.wlf" }
+map BJ3L08 "Shattenspender 2" { levelnum = 9008 next = BJ3L09 secretnext = BJ3S02 par = 135 music = "Music/BJ3MUS06.wlf" }
+map BJ3L09 "Shattenspender 3" { levelnum = 9009 next = BJ3L10 secretnext = BJ3S02 par = 150 music = "Music/BJ3MUS02.wlf" }
+map BJ3L10 "Shattenspender 4" { levelnum = 9010 next = BJ3L11 secretnext = BJ3S02 par = 120 music = "Music/BJ3MUS13.wlf" }
+map BJ3L11 "Shattenspender 5" { levelnum = 9011 next = BJ3L12 secretnext = BJ3S02 par = 120 music = "Music/BJ3MUS12.wlf" }
+map BJ3L12 "Tunnel 2" { levelnum = 9012 next = BJ3L13 secretnext = BJ3S02 par = 210 music = "Music/BJ3MUS01.wlf" }
+map BJ3L13 "Daemmerung 1" { levelnum = 9013 next = BJ3L14 secretnext = BJ3S02 par = 180 music = "Music/BJ3MUS17.wlf" }
+map BJ3L14 "Daemmerung 2" { levelnum = 9014 next = BJ3L15 secretnext = BJ3S02 par = 120 music = "Music/BJ3MUS20.wlf" }
+map BJ3L15 "Daemmerung 3" { levelnum = 9015 next = BJ3L16 secretnext = BJ3S02 par = 240 music = "Music/BJ3MUS26.wlf" }
+map BJ3L16 "Daemmerung 4" { levelnum = 9016 next = BJ3L17 secretnext = BJ3S02 par = 360 music = "Music/BJ3MUS08.wlf" }
+map BJ3L17 "Daemmerung 5" { levelnum = 9017 next = BJ3L18 secretnext = BJ3S03 par = 60 music = "Music/BJ3MUS05.wlf" }
+map BJ3L18 "Daemmerung 6" { levelnum = 9018 next = BJ3L19 secretnext = BJ3S03 par = 180 music = "Music/BJ3MUS15.wlf" }
+map BJ3L19 "Tunnel 3" { levelnum = 9019 next = BJ3L20 secretnext = BJ3S03 par = 120 music = "Music/BJ3MUS03.wlf" }
+map BJ3L20 "Eisenschwert 1" { levelnum = 9020 next = BJ3L21 secretnext = BJ3S03 par = 240 music = "Music/BJ3MUS07.wlf" }
+map BJ3L21 "Eisenschwert 2" { levelnum = 9021 next = BJ3L22 secretnext = BJ3S03 par = 90 music = "Music/BJ3MUS16.wlf" }
+map BJ3L22 "Eisenschwert 3" { levelnum = 9022 next = BJ3L23 secretnext = BJ3S03 par = 210 music = "Music/BJ3MUS12.wlf" }
+map BJ3L23 "Eisenschwert 4" { levelnum = 9023 next = BJ3L24 secretnext = BJ3S04 par = 150 music = "Music/BJ3MUS06.wlf" }
+map BJ3L24 "Eisenschwert 5" { levelnum = 9024 next = BJ3L25 secretnext = BJ3S04 par = 150 music = "Music/BJ3MUS14.wlf" }
+map BJ3L25 "Tunnel 4" { levelnum = 9025 next = BJ3L26 secretnext = BJ3S04 par = 210 music = "Music/BJ3MUS05.wlf" }
+map BJ3L26 "Hollenhammer 1" { levelnum = 9026 next = BJ3L27 secretnext = BJ3S04 par = 150 music = "Music/BJ3MUS13.wlf" }
+map BJ3L27 "Hollenhammer 2" { levelnum = 9027 next = BJ3L28 secretnext = BJ3S04 par = 120 music = "Music/BJ3MUS15.wlf" }
+map BJ3L28 "Hollenhammer 3" { levelnum = 9028 next = BJ3L29 secretnext = BJ3S04 par = 360 music = "Music/BJ3MUS17.wlf" }
+map BJ3L29 "Hollenhammer 4" { levelnum = 9029 next = BJ3L30 secretnext = BJ3S05 par = 90 music = "Music/BJ3MUS20.wlf" }
+map BJ3L30 "Tunnel 5" { levelnum = 9030 next = BJ3L31 secretnext = BJ3S05 par = 150 music = "Music/BJ3MUS07.wlf" }
+map BJ3L31 "Dolchteufel 1" { levelnum = 9031 next = BJ3L32 secretnext = BJ3S05 par = 120 music = "Music/BJ3MUS06.wlf" }
+map BJ3L32 "Dolchteufel 2" { levelnum = 9032 next = BJ3L33 secretnext = BJ3S05 par = 120 music = "Music/BJ3MUS26.wlf" }
+map BJ3L33 "Dolchteufel 3" { levelnum = 9033 next = BJ3L34 secretnext = BJ3S05 par = 90 music = "Music/BJ3MUS13.wlf" }
+map BJ3L34 "Bunker 1" { levelnum = 9034 next = BJ3L35 secretnext = BJ3S05 par = 60 music = "Music/BJ3MUS08.wlf" }
+map BJ3L35 "Bunker 2" { levelnum = 9035 next = BJ3L36 secretnext = BJ3S05 par = 270 music = "Music/BJ3MUS17.wlf" }
+map BJ3L36 "Bunker 3" { levelnum = 9036 next = BJ3L37 secretnext = BJ3S07 par = 210 music = "Music/BJ3MUS12.wlf" }
+map BJ3L37 "Bunker 4" { levelnum = 9037 next = BJ3L38 secretnext = BJ3S07 par = 120 music = "Music/BJ3MUS01.wlf" }
+map BJ3L38 "Bunker 5" { levelnum = 9038 next = BJ3L39 secretnext = BJ3S07 par = 270 music = "Music/BJ3MUS26.wlf" }
+map BJ3L39 "Bunker 6" { levelnum = 9039 next = BJ3L40 secretnext = BJ3S07 par = 210 music = "Music/BJ3MUS25.wlf" }
+map BJ3L40 "Schabbs' Office" { levelnum = 9040 next = BJ3L41 secretnext = BJ3S07 par = 120 music = "Music/BJ3MUS14.wlf" }
+map BJ3L41 "Dolchteufel - Executive Level" { levelnum = 9041 next = EndGame1 secretnext = BJ3S07 par = 210 music = "Music/BJ3MUS23.wlf" }
+
+map BJ3S01 "Shattenspender - Cellars" { levelnum = 9042 next = BJ3L08 secretnext = BJ3L08 par = 0 music = "Music/BJ3MUS01.wlf" }
+map BJ3S02 "Daemmerung - Morgue" { levelnum = 9043 next = BJ3L17 secretnext = BJ3S03 par = 0 music = "Music/BJ3MUS12.wlf" }
+map BJ3S03 "Eisenschwert - Subterrane" { levelnum = 9044 next = BJ3L23 secretnext = BJ3S04 par = 0 music = "Music/BJ3MUS02.wlf" }
+map BJ3S04 "Hollenhammer - Sewers" { levelnum = 9045 next = BJ3L29 secretnext = BJ3S06 par = 0 music = "Music/BJ3MUS26.wlf" }
+map BJ3S05 "Bunker - Schabbs' Treasury" { levelnum = 9046 next = BJ3L36 secretnext = BJ3S07 par = 0 music = "Music/BJ3MUS09.wlf" }
+map BJ3S06 "The Great Officer Turkey Shoot" { levelnum = 9047 next = BJ3L29 secretnext = BJ3S05 par = 0 music = "Music/BJ3MUS24.wlf" }
+map BJ3S07 "Contemporary Insanity" { levelnum = 9048 next = EndGame1 secretnext = EndGame1 par = 0 music = "Music/BJ3MUS11.wlf" }

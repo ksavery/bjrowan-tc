@@ -1,0 +1,502 @@
+// BJ3: map tile and object codes -> walls, doors and actors
+
+BJ3
+{
+	0
+	{
+		Walls
+		{
+			Default
+			{
+				Tiles = 0x01-0x41, 0x55;
+				Flags = Wall;
+			}
+			0x01
+			{
+				Pattern = "BJ3/Wall0000", "BJ3/Wall0001";
+			}
+			0x02
+			{
+				Pattern = "BJ3/Wall0002", "BJ3/Wall0003";
+			}
+			0x03
+			{
+				Pattern = "BJ3/Wall0004", "BJ3/Wall0005";
+			}
+			0x04
+			{
+				Pattern = "BJ3/Wall0006", "BJ3/Wall0007";
+			}
+			0x05
+			{
+				Pattern = "BJ3/Wall0008", "BJ3/Wall0009";
+			}
+			0x06
+			{
+				Pattern = "BJ3/Wall0010", "BJ3/Wall0011";
+			}
+			0x07
+			{
+				Pattern = "BJ3/Wall0012", "BJ3/Wall0013";
+			}
+			0x08
+			{
+				Pattern = "BJ3/Wall0014", "BJ3/Wall0015";
+			}
+			0x09
+			{
+				Pattern = "BJ3/Wall0016", "BJ3/Wall0017";
+			}
+			0x0A
+			{
+				Pattern = "BJ3/Wall0018", "BJ3/Wall0019";
+			}
+			0x0B
+			{
+				Pattern = "BJ3/Wall0020", "BJ3/Wall0021";
+			}
+			0x0C
+			{
+				Pattern = "BJ3/Wall0022", "BJ3/Wall0023";
+			}
+			0x0D
+			{
+				Pattern = "BJ3/Wall0024", "BJ3/Wall0025";
+			}
+			0x0E
+			{
+				Pattern = "BJ3/Wall0026", "BJ3/Wall0027";
+			}
+			0x0F
+			{
+				Pattern = "BJ3/Wall0028", "BJ3/Wall0029";
+			}
+			0x10
+			{
+				Pattern = "BJ3/Wall0030", "BJ3/Wall0031";
+			}
+			0x11
+			{
+				Pattern = "BJ3/Wall0032", "BJ3/Wall0033";
+			}
+			0x12
+			{
+				Pattern = "BJ3/Wall0034", "BJ3/Wall0035";
+			}
+			0x13
+			{
+				Pattern = "BJ3/Wall0036", "BJ3/Wall0037";
+			}
+			0x14
+			{
+				Pattern = "BJ3/Wall0038", "BJ3/Wall0039";
+			}
+			0x15
+			{
+				Pattern = "BJ3/Wall0040", "BJ3/Wall0041";
+				Special = 80, 10;
+				Flags = Directional;
+			}
+			0x16
+			{
+				Pattern = "BJ3/Wall0042", "BJ3/Wall0043";
+				Flags = Directional;
+			}
+			0x17
+			{
+				Pattern = "BJ3/Wall0044", "BJ3/Wall0045";
+			}
+			0x18
+			{
+				Pattern = "BJ3/Wall0046", "BJ3/Wall0047";
+			}
+			0x19
+			{
+				Pattern = "BJ3/Wall0048", "BJ3/Wall0049";
+				Flags = Directional;
+			}
+			0x1A
+			{
+				Pattern = "BJ3/Wall0050", "BJ3/Wall0051";
+			}
+			0x1B
+			{
+				Pattern = "BJ3/Wall0052", "BJ3/Wall0053";
+			}
+			0x1C
+			{
+				Pattern = "BJ3/Wall0054", "BJ3/Wall0055";
+			}
+			0x1D
+			{
+				Pattern = "BJ3/Wall0056", "BJ3/Wall0057";
+			}
+			0x1E
+			{
+				Pattern = "BJ3/Wall0058", "BJ3/Wall0059";
+			}
+			0x1F
+			{
+				Pattern = "BJ3/Wall0060", "BJ3/Wall0061";
+			}
+			0x20
+			{
+				Pattern = "BJ3/Wall0062", "BJ3/Wall0063";
+			}
+			0x21
+			{
+				Pattern = "BJ3/Wall0064", "BJ3/Wall0065";
+			}
+			0x22
+			{
+				Pattern = "BJ3/Wall0066", "BJ3/Wall0067";
+			}
+			0x23
+			{
+				Pattern = "BJ3/Wall0068", "BJ3/Wall0069";
+			}
+			0x24
+			{
+				Pattern = "BJ3/Wall0070", "BJ3/Wall0071";
+			}
+			0x25
+			{
+				Pattern = "BJ3/Wall0072", "BJ3/Wall0073";
+			}
+			0x26
+			{
+				Pattern = "BJ3/Wall0074", "BJ3/Wall0075";
+			}
+			0x27
+			{
+				Pattern = "BJ3/Wall0076", "BJ3/Wall0077";
+			}
+			0x28
+			{
+				Pattern = "BJ3/Wall0078", "BJ3/Wall0079";
+			}
+			0x29
+			{
+				Pattern = "BJ3/Wall0080", "BJ3/Wall0081";
+			}
+			0x2A
+			{
+				Pattern = "BJ3/Wall0082", "BJ3/Wall0083";
+			}
+			0x2B
+			{
+				Pattern = "BJ3/Wall0084", "BJ3/Wall0085";
+			}
+			0x2C
+			{
+				Pattern = "BJ3/Wall0086", "BJ3/Wall0087";
+			}
+			0x2D
+			{
+				Pattern = "BJ3/Wall0088", "BJ3/Wall0089";
+			}
+			0x2E
+			{
+				Pattern = "BJ3/Wall0090", "BJ3/Wall0091";
+			}
+			0x2F
+			{
+				Pattern = "BJ3/Wall0092", "BJ3/Wall0093";
+			}
+			0x30
+			{
+				Pattern = "BJ3/Wall0094", "BJ3/Wall0095";
+			}
+			0x31
+			{
+				Pattern = "BJ3/Wall0096", "BJ3/Wall0097";
+			}
+			0x32
+			{
+				Pattern = "BJ3/Wall0098", "BJ3/Wall0099";
+			}
+			0x33
+			{
+				Pattern = "BJ3/Wall0100", "BJ3/Wall0101";
+			}
+			0x34
+			{
+				Pattern = "BJ3/Wall0102", "BJ3/Wall0103";
+			}
+			0x35
+			{
+				Pattern = "BJ3/Wall0104", "BJ3/Wall0105";
+			}
+			0x36
+			{
+				Pattern = "BJ3/Wall0106", "BJ3/Wall0107";
+			}
+			0x37
+			{
+				Pattern = "BJ3/Wall0108", "BJ3/Wall0109";
+			}
+			0x38
+			{
+				Pattern = "BJ3/Wall0110", "BJ3/Wall0111";
+			}
+			0x39
+			{
+				Pattern = "BJ3/Wall0112", "BJ3/Wall0113";
+			}
+			0x3A
+			{
+				Pattern = "BJ3/Wall0114", "BJ3/Wall0115";
+			}
+			0x3B
+			{
+				Pattern = "BJ3/Wall0116", "BJ3/Wall0117";
+			}
+			0x3C
+			{
+				Pattern = "BJ3/Wall0118", "BJ3/Wall0119";
+			}
+			0x3D
+			{
+				Pattern = "BJ3/Wall0120", "BJ3/Wall0121";
+			}
+			0x3E
+			{
+				Pattern = "BJ3/Wall0122", "BJ3/Wall0123";
+			}
+			0x3F
+			{
+				Pattern = "BJ3/Wall0124", "BJ3/Wall0125";
+			}
+			0x40
+			{
+				Pattern = "BJ3/Wall0126", "BJ3/Wall0127";
+			}
+			0x41
+			{
+				Pattern = "BJ3/Wall0128", "BJ3/Wall0129";
+			}
+			0x55
+			{
+				Pattern = "BJ3/Wall0040", "BJ3/Wall0041";
+				Flags = Directional;
+			}
+		}
+
+		Doors
+		{
+			Default
+			{
+				Tiles = 0x5A, 0x5B;
+				Pattern = "BJ3/Wall0130", "BJ3/Wall0131";
+				Frame = "BJ3/Wall0132", "BJ3/Wall0133";
+				Flags = Door;
+			}
+
+			Locked
+			{
+				Default
+				{
+					Tiles = 0x5C-0x63;
+					Pattern = "BJ3/Wall0136", "BJ3/Wall0137";
+					Frame = "BJ3/Wall0132", "BJ3/Wall0133";
+					Flags = Door;
+				}
+
+				0x5C { Key = 1; }
+				0x5D { Key = 1; }
+				0x5E { Key = 2; }
+				0x5F { Key = 2; }
+				0x60 { Key = 3; }
+				0x61 { Key = 3; }
+				0x62 { Key = 4; Pattern = "BJ3/Wall0056", "BJ3/Wall0057"; }
+				0x63 { Key = 4; Pattern = "BJ3/Wall0056", "BJ3/Wall0057"; }
+			}
+
+			Extra
+			{
+				Default
+				{
+					Tiles = 0x66, 0x67;
+					Pattern = "BJ3/Wall0068", "BJ3/Wall0069";
+					Frame = "BJ3/Wall0132", "BJ3/Wall0133";
+					Flags = Door;
+				}
+			}
+			Elevator
+			{
+				Default
+				{
+					Tiles = 0x64, 0x65;
+					Pattern = "BJ3/Wall0134", "BJ3/Wall0135";
+					Frame = "BJ3/Wall0132", "BJ3/Wall0133";
+					Flags = Door;
+				}
+			}
+		}
+	}
+
+	1
+	{
+		29 = "Bj3DogFood";
+		35 = "TotengraeberHypo";
+		43 = "Bj3YellowKey";
+		44 = "Bj3BlueKey";
+		47 = "Bj3PlateofFood";
+		48 = "Bj3FirstAidKit";
+		49 = "Bj3Clip";
+		50 = "Bj3MachineGun";
+		51 = "Bj3Chaingun";
+		52 = "Bj3Cross";
+		53 = "Bj3Chalice";
+		54 = "Bj3Chest";
+		55 = "Bj3Crown";
+		56 = "TotengraeberAdrenaline";
+		59 = "TotengraeberBronzeKey";
+		60 = "TotengraeberElevatorKey";
+		63 = "Bj3ClipBox";
+		64 = "TotengraeberRedLamp";
+		67 = "TotengraeberCyanLamp";
+		68 = "TotengraeberBlackDrum";
+		69 = "TotengraeberPotPlant";
+		72 = "TotengraeberToilet";
+		73 = "TotengraeberTable";
+		74 = "Bj3ClipBox";
+		108 = "Bj3Guard", 1, 0, 0;
+		109 = "Bj3Guard", 1, 90, 0;
+		110 = "Bj3Guard", 1, 180, 0;
+		111 = "Bj3Guard", 1, 270, 0;
+		112 = "Bj3Guard", 1, 0, 1;
+		113 = "Bj3Guard", 1, 90, 1;
+		114 = "Bj3Guard", 1, 180, 1;
+		115 = "Bj3Guard", 1, 270, 1;
+		116 = "Bj3Officer", 1, 0, 0;
+		117 = "Bj3Officer", 1, 90, 0;
+		118 = "Bj3Officer", 1, 180, 0;
+		119 = "Bj3Officer", 1, 270, 0;
+		120 = "Bj3Officer", 1, 0, 1;
+		121 = "Bj3Officer", 1, 90, 1;
+		122 = "Bj3Officer", 1, 180, 1;
+		123 = "Bj3Officer", 1, 270, 1;
+		124 = "Bj3RandGuard";
+		126 = "Bj3SS", 1, 0, 0;
+		127 = "Bj3SS", 1, 90, 0;
+		128 = "Bj3SS", 1, 180, 0;
+		129 = "Bj3SS", 1, 270, 0;
+		130 = "Bj3SS", 1, 0, 1;
+		131 = "Bj3SS", 1, 90, 1;
+		132 = "Bj3SS", 1, 180, 1;
+		133 = "Bj3SS", 1, 270, 1;
+		134 = "Bj3Dog", 1, 0, 0;
+		135 = "Bj3Dog", 1, 90, 0;
+		136 = "Bj3Dog", 1, 180, 0;
+		137 = "Bj3Dog", 1, 270, 0;
+		138 = "Bj3Dog", 1, 0, 1;
+		139 = "Bj3Dog", 1, 90, 1;
+		140 = "Bj3Dog", 1, 180, 1;
+		141 = "Bj3Dog", 1, 270, 1;
+		144 = "Bj3Guard", 3, 0, 0;
+		145 = "Bj3Guard", 3, 90, 0;
+		146 = "Bj3Guard", 3, 180, 0;
+		147 = "Bj3Guard", 3, 270, 0;
+		148 = "Bj3Guard", 3, 0, 1;
+		149 = "Bj3Guard", 3, 90, 1;
+		150 = "Bj3Guard", 3, 180, 1;
+		151 = "Bj3Guard", 3, 270, 1;
+		152 = "Bj3Officer", 3, 0, 0;
+		153 = "Bj3Officer", 3, 90, 0;
+		154 = "Bj3Officer", 3, 180, 0;
+		155 = "Bj3Officer", 3, 270, 0;
+		156 = "Bj3Officer", 3, 0, 1;
+		157 = "Bj3Officer", 3, 90, 1;
+		158 = "Bj3Officer", 3, 180, 1;
+		159 = "Bj3Officer", 3, 270, 1;
+		160 = "Bj3FakeHitler";
+		162 = "Bj3SS", 3, 0, 0;
+		163 = "Bj3SS", 3, 90, 0;
+		164 = "Bj3SS", 3, 180, 0;
+		165 = "Bj3SS", 3, 270, 0;
+		166 = "Bj3SS", 3, 0, 1;
+		167 = "Bj3SS", 3, 90, 1;
+		168 = "Bj3SS", 3, 180, 1;
+		169 = "Bj3SS", 3, 270, 1;
+		170 = "Bj3Dog", 3, 0, 0;
+		171 = "Bj3Dog", 3, 90, 0;
+		172 = "Bj3Dog", 3, 180, 0;
+		173 = "Bj3Dog", 3, 270, 0;
+		174 = "Bj3Dog", 3, 0, 1;
+		175 = "Bj3Dog", 3, 90, 1;
+		176 = "Bj3Dog", 3, 180, 1;
+		177 = "Bj3Dog", 3, 270, 1;
+		178 = "Bj3MechaHitler";
+		179 = "Bj3FatFace";
+		180 = "Bj3Guard", 4, 0, 0;
+		181 = "Bj3Guard", 4, 90, 0;
+		182 = "Bj3Guard", 4, 180, 0;
+		183 = "Bj3Guard", 4, 270, 0;
+		184 = "Bj3Guard", 4, 0, 1;
+		185 = "Bj3Guard", 4, 90, 1;
+		186 = "Bj3Guard", 4, 180, 1;
+		187 = "Bj3Guard", 4, 270, 1;
+		188 = "Bj3Officer", 4, 0, 0;
+		189 = "Bj3Officer", 4, 90, 0;
+		190 = "Bj3Officer", 4, 180, 0;
+		191 = "Bj3Officer", 4, 270, 0;
+		192 = "Bj3Officer", 4, 0, 1;
+		193 = "Bj3Officer", 4, 90, 1;
+		194 = "Bj3Officer", 4, 180, 1;
+		195 = "Bj3Officer", 4, 270, 1;
+		196 = "Bj3Schabbs";
+		197 = "Bj3Gretel";
+		198 = "Bj3SS", 4, 0, 0;
+		199 = "Bj3SS", 4, 90, 0;
+		200 = "Bj3SS", 4, 180, 0;
+		201 = "Bj3SS", 4, 270, 0;
+		202 = "Bj3SS", 4, 0, 1;
+		203 = "Bj3SS", 4, 90, 1;
+		204 = "Bj3SS", 4, 180, 1;
+		205 = "Bj3SS", 4, 270, 1;
+		206 = "Bj3Dog", 4, 0, 0;
+		207 = "Bj3Dog", 4, 90, 0;
+		208 = "Bj3Dog", 4, 180, 0;
+		209 = "Bj3Dog", 4, 270, 0;
+		210 = "Bj3Dog", 4, 0, 1;
+		211 = "Bj3Dog", 4, 90, 1;
+		212 = "Bj3Dog", 4, 180, 1;
+		213 = "Bj3Dog", 4, 270, 1;
+		214 = "Bj3Hans";
+		215 = "Bj3Gift";
+		216 = "Bj3Mutant", 1, 0, 0;
+		217 = "Bj3Mutant", 1, 90, 0;
+		218 = "Bj3Mutant", 1, 180, 0;
+		219 = "Bj3Mutant", 1, 270, 0;
+		220 = "Bj3Mutant", 1, 0, 1;
+		221 = "Bj3Mutant", 1, 90, 1;
+		222 = "Bj3Mutant", 1, 180, 1;
+		223 = "Bj3Mutant", 1, 270, 1;
+		224 = "TotengraeberGurney";
+		225 = "TotengraeberGurneySheet";
+		226 = "TotengraeberGurneyBody";
+		227 = "TotengraeberLightBulb";
+		234 = "Bj3Mutant", 3, 0, 0;
+		235 = "Bj3Mutant", 3, 90, 0;
+		236 = "Bj3Mutant", 3, 180, 0;
+		237 = "Bj3Mutant", 3, 270, 0;
+		238 = "Bj3Mutant", 3, 0, 1;
+		239 = "Bj3Mutant", 3, 90, 1;
+		240 = "Bj3Mutant", 3, 180, 1;
+		241 = "Bj3Mutant", 3, 270, 1;
+		252 = "Bj3Mutant", 4, 0, 0;
+		253 = "Bj3Mutant", 4, 90, 0;
+		254 = "Bj3Mutant", 4, 180, 0;
+		255 = "Bj3Mutant", 4, 270, 0;
+		256 = "Bj3Mutant", 4, 0, 1;
+		257 = "Bj3Mutant", 4, 90, 1;
+		258 = "Bj3Mutant", 4, 180, 1;
+		259 = "Bj3Mutant", 4, 270, 1;
+		260 = "TotengraeberDeadGuard";
+		261 = "TotengraeberDeadSS";
+		262 = "TotengraeberDeadOfficer";
+		263 = "TotengraeberDeadMutant";
+		264 = "TotengraeberDeadDog";
+	}
+}

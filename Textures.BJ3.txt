@@ -1,0 +1,13 @@
+// BJ3 sprite namespace declarations for VSWAP.BJ3 canvas textures.
+
+// The automap's X over solid things (Scripts/Totengraeber/MapBlocks.zs, from areyep-tc)
+Sprite AMBKA0, 32, 32
+{
+	Offset 16, 16
+	Patch "Patches/AMBLOCK.png", 0, 0
+}
+
+// Sign-on screens: the TC's (Wolf3D v1.4 sign-on) with TOTEN.EXE's GT Interactive logo
+// box (x 250-314, y 18-50) in place of Apogee's, from a raw DOSBox frame of TOTEN.EXE
+Graphic BJ3START, 320, 200 { Patch "Graphics/BJ3/Startup.png", 0, 0 }
+Graphic BJ3STAR2, 320, 200 { Patch "Graphics/BJ3/Startup2.png", 0, 0 }

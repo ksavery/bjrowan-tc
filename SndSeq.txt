@@ -1,0 +1,26 @@
+// Project Totengraeber (BJ3) door and pushwall sound sequences.
+
+:BJ3DOOROPEN
+	Volume 127
+	PlayUntilDone bj3/opendoor
+	NoStopCutoff
+end
+
+:BJ3DOORCLOSE
+	Volume 127
+	PlayUntilDone bj3/closedoor
+	NoStopCutoff
+end
+
+[BJ3DOOR
+	Door 11
+	0 BJ3DOOROPEN
+	1 BJ3DOORCLOSE
+]
+
+:BJ3PUSHWALL
+	Door 12
+	Volume 127
+	PlayUntilDone bj3/pushwall
+	NoStopCutoff
+end
